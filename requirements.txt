@@ -1,0 +1,9 @@
+torch
+numpy
+Pillow
+opencv-python
+scipy
+pandas
+matplotlib
+tqdm
+openpyxl
